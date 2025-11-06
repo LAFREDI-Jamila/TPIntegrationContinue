@@ -1,0 +1,16 @@
+name: Bonjour
+
+on: [push]  # Le workflow se déclenche à chaque push
+
+jobs:
+  Salutations:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello
+        env:
+          personneASaluer: 'Mon voisin Totoro'
+        run: echo "Bonjour ${personneASaluer}"
+
+      - name: L'heure
+        run: echo "Il est $(date)."
